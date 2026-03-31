@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Marcus Roberto Silva Prado</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Marcus Prado</div>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="hero">
+            <div class="container">
+                <h1>Marcus Roberto Silva Prado</h1>
+                <p class="tagline">Educação Física | Estudante de ADS na Uninter</p>
+                <p>Residente em Brasília-DF, estou unindo minha experiência em Educação Física com o mundo da tecnologia para criar soluções inovadoras.</p>
+            </div>
+        </section>
+
+        <section id="formacao" class="container">
+            <h2>Formação Acadêmica</h2>
+            <div class="card">
+                <p><strong>Educação Física</strong> - Bacharelado e Licenciatura</p>
+                <p><strong>Análise e Desenvolvimento de Sistemas</strong> - Uninter (Em curso)</p>
+            </div>
+        </section>
+
+        <section id="portfolio" class="container">
+            <h2>Meu Portfólio</h2>
+            <div class="card">
+                <h3>Sistema de Oficina Mecânica</h3>
+                <p>Projeto de Banco de Dados MySQL com modelagem MER e consultas complexas de ordens de serviço.</p>
+            </div>
+        </section>
+
+        <section id="contato" class="container">
+            <h2>Contato</h2>
+            <div class="info-contato">
+                <p>📧 <strong>E-mail:</strong> marcusrsp@live.com</p>
+                <p>📱 <strong>WhatsApp:</strong> (61) 99663-7400</p>
+                <p>📍 <strong>Localização:</strong> Brasília - DF</p>
+            </div>
+
+            <form id="formContato">
+                <input type="text" id="nome" placeholder="Seu Nome" required>
+                <input type="email" id="email" placeholder="Seu E-mail" required>
+                <textarea id="mensagem" rows="4" placeholder="Sua Mensagem" required></textarea>
+                <button type="submit" id="btnEnviar">Enviar Mensagem</button>
+            </form>
+            <div id="mensagemSucesso" style="display:none;" class="success-msg">
+                Obrigado! Mensagem enviada com sucesso.
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Marcus Roberto Silva Prado - RU: 5458909</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
